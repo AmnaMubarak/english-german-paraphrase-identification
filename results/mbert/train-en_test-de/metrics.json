@@ -1,0 +1,38 @@
+{
+  "method": "mbert",
+  "train_lang": "en",
+  "test_lang": "de",
+  "n": 2000,
+  "accuracy": 0.8615,
+  "precision": 0.8140243902439024,
+  "recall": 0.8949720670391061,
+  "f1": 0.8525811601915912,
+  "macro_f1": 0.8609911930142303,
+  "confusion_matrix": {
+    "tn": 922,
+    "fp": 183,
+    "fn": 94,
+    "tp": 801
+  },
+  "model": "bert-base-multilingual-cased",
+  "n_train": 49401,
+  "epochs": 3,
+  "validation_accuracy": 0.936,
+  "history": [
+    {
+      "epoch": 1,
+      "val_accuracy": 0.9205,
+      "val_f1": 0.912396694214876
+    },
+    {
+      "epoch": 2,
+      "val_accuracy": 0.9265,
+      "val_f1": 0.9155657668006892
+    },
+    {
+      "epoch": 3,
+      "val_accuracy": 0.936,
+      "val_f1": 0.927355278093076
+    }
+  ]
+}

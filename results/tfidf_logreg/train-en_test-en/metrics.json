@@ -1,0 +1,20 @@
+{
+  "method": "tfidf_logreg",
+  "train_lang": "en",
+  "test_lang": "en",
+  "n": 2000,
+  "accuracy": 0.73,
+  "precision": 0.7041156840934372,
+  "recall": 0.6979051819184123,
+  "f1": 0.7009966777408638,
+  "macro_f1": 0.7274354400554821,
+  "confusion_matrix": {
+    "tn": 827,
+    "fp": 266,
+    "fn": 274,
+    "tp": 633
+  },
+  "best_C": 3.0,
+  "n_train": 49401,
+  "validation_accuracy": 0.7475
+}
